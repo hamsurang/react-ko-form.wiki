@@ -13,6 +13,7 @@ react-ko-form은 일관된 번역을 제공하기 위해 아래 규칙을 지켜
 2. blur - `블러(blur)`로 표기 
 3. optional array - `의존성 배열(optional array)`로 표기
 4. flat field array - `평면 필드 배열(flat field array)`로 표기 
+5. properties - `속성(properties)`로 표기
 
 ## 영문 표기 단어
 1. flush
