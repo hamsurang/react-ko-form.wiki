@@ -7,6 +7,7 @@ react-ko-form은 일관된 번역을 제공하기 위해 아래 규칙을 지켜
 3. submission - `제출`로 표기(제출이라는 번역이 어색하다면 **영어로 표기**)
 4. input - 맥락에 따라 `인풋` / `입력`으로 표기
 5. error - `에러`로 표기 
+6. send - `전달`로 표기
 
 ## 병기 표현 규칙
 1. register/registered - `등록(register)`으로 표기
