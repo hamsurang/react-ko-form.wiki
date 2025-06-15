@@ -10,6 +10,7 @@ react-ko-form은 일관된 번역을 제공하기 위해 아래 규칙을 지켜
 6. send - `전달`로 표기
 7. submit - `전송`으로 표기
 8. prop - `속성`으로 표기
+9. rerendering - `리렌더링`으로 표기
 
 ## 병기 표현 규칙
 1. register/registered - `등록(register)`으로 표기
