@@ -22,6 +22,7 @@ react-ko-form은 일관된 번역을 제공하기 위해 아래 규칙을 지켜
 7. touched - `터치된(touched)`로 표기
 8. dirty - `변경된(dirty)`로 표기
 9. render phase - `렌더 단계(render phase)`로 표기 
+10. export - `내보내기(export)`로 표기
 
 ## 영문 표기 단어
 1. flush
