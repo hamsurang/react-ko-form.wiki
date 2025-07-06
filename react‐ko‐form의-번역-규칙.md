@@ -23,10 +23,13 @@ react-ko-form은 일관된 번역을 제공하기 위해 아래 규칙을 지켜
 8. dirty - `변경된(dirty)`로 표기
 9. render phase - `렌더 단계(render phase)`로 표기 
 10. export - `내보내기(export)`로 표기
+11. dependency array - `의존성 배열(dependency array)`로 표기
 
 ## 영문 표기 단어
 1. flush
 - flush는 번역으로는 원문의 의미가 전달이 어렵다고 판단하여 영문으로 표기하기로 결정. 
+2. import
+- import는 번역으로는 원문의 의미가 전달이 어렵다고 판단하여 영문으로 표기하기로 결정. 
 
 ## 제목
 부제목 같은 경우(Props, Examples, Rules) 번역하지 않습니다. <br/>
