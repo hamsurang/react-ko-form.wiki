@@ -26,10 +26,10 @@ react-ko-form은 일관된 번역을 제공하기 위해 아래 규칙을 지켜
 11. dependency array - `의존성 배열(dependency array)`로 표기
 
 ## 영문 표기 단어
+- 하기 영문 표기들은 원문의 의미 전달이 어려워 영문으로 표기하기로 결정.
 1. flush
-- flush는 번역으로는 원문의 의미가 전달이 어렵다고 판단하여 영문으로 표기하기로 결정. 
 2. import
-- import는 번역으로는 원문의 의미가 전달이 어렵다고 판단하여 영문으로 표기하기로 결정. 
+3. dispatch
 
 ## 제목
 부제목 같은 경우(Props, Examples, Rules) 번역하지 않습니다. <br/>
