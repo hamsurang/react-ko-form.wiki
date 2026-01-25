@@ -18,12 +18,11 @@ react-ko-form은 일관된 번역을 제공하기 위해 아래 규칙을 지켜
 3. optional array - `의존성 배열(optional array)`로 표기
 4. flat field array - `평면 필드 배열(flat field array)`로 표기 
 5. properties - `속성(properties)`로 표기
-6. props - `속성(props)`으로 표기
-7. touched - `터치된(touched)`로 표기
-8. dirty - `변경된(dirty)`로 표기
-9. render phase - `렌더 단계(render phase)`로 표기 
-10. export - `내보내기(export)`로 표기
-11. dependency array - `의존성 배열(dependency array)`로 표기
+6. touched - `터치된(touched)`로 표기
+7. dirty - `변경된(dirty)`로 표기
+8. render phase - `렌더 단계(render phase)`로 표기 
+9. export - `내보내기(export)`로 표기
+10. dependency array - `의존성 배열(dependency array)`로 표기
 
 ## 영문 표기 단어
 - 하기 영문 표기들은 원문의 의미 전달이 어려워 영문으로 표기하기로 결정.
